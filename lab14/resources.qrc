@@ -1,0 +1,7 @@
+<RCC>
+    <qresource prefix="/">
+        <file>img_res/icon-profile-1.png</file>
+        <file>img_res/icon-profile-2.png</file>
+        <file>img_res/icon-profile-3.png</file>
+    </qresource>
+</RCC>
